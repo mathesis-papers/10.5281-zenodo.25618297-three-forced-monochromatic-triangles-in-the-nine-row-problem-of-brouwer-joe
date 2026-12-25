@@ -5,13 +5,15 @@
 We strengthen the affirmative answer in Four colors are necessary on the nine-row triangular lattice (29 November 2026, iis:2611.00401, Theorem, p. 1) to Question 2 of Brouwer, Joe, Noble and Noble (arXiv:2405.12321v1, §2, p. 4). Exhaustive enumeration gives a minimum of three monochromatic equilateral triangles in a three-coloring. At equality they are pairwise disjoint and exactly one occupies one of six specified positions. Exactly 51 pairs of points can be deleted to allow a proper three-coloring. Counting the six positions twice gives a quartic lower bound on larger patches.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25618298](https://doi.org/10.5281/zenodo.25618298)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25618297](https://doi.org/10.5281/zenodo.25618297)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [brouwer-joe-noble-noble-2024-triangular-lattice-question-2](https://mathesis-omega-research.apps.chrono-ai.fun/papers/brouwer-joe-noble-noble-2024-triangular-lattice-question-2?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Three forced monochromatic triangles in the nine-row problem of Brouwer, Joe, Noble and Noble. Extending Four colors are necessary on the nine-row triangular lattice. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/brouwer-joe-noble-noble-2024-triangular-lattice-question-2?version=1
+Haobo Ma, Wenlin Zhang (2026). Three forced monochromatic triangles in the nine-row problem of Brouwer, Joe, Noble and Noble. Extending Four colors are necessary on the nine-row triangular lattice. Mathesis, version 1. https://doi.org/10.5281/zenodo.25618298
 
 ## Statement progress
 
