@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Three forced monochromatic triangles in the nine-row problem of Brouwer, Joe, Noble and Noble. Extending Four colors are necessary on the nine-row triangular lattice"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-25"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/brouwer-joe-noble-noble-2024-triangular-lattice-question-2?version=1"
+license: "CC-BY-4.0"

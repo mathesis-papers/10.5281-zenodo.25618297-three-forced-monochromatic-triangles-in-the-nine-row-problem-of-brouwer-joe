@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 68013,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "beb7b38ad603157fa5307a55a06e1d6ea448d2fdb1004125c4df77d2ef230fac",
+      "sha256": "beb7b38ad603157fa5307a55a06e1d6ea448d2fdb1004125c4df77d2ef230fac"
+    },
+    "source": {
+      "bytes": 8364,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "dfde642410ac1918a3db227a1db260443086726e31ba4ed1e434cecbc3c3089e",
+      "sha256": "dfde642410ac1918a3db227a1db260443086726e31ba4ed1e434cecbc3c3089e"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We strengthen the affirmative answer in Four colors are necessary on the nine-row triangular lattice (29 November 2026, iis:2611.00401, Theorem, p. 1) to Question 2 of Brouwer, Joe, Noble and Noble (arXiv:2405.12321v1, §2, p. 4). Exhaustive enumeration gives a minimum of three monochromatic equilateral triangles in a three-coloring. At equality they are pairwise disjoint and exactly one occupies one of six specified positions. Exactly 51 pairs of points can be deleted to allow a proper three-coloring. Counting the six positions twice gives a quartic lower bound on larger patches.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "637e1336c682d412c382fe504027bee7a9b8b4bc",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/637e1336c682d412c382fe504027bee7a9b8b4bc/D5/S0/FiniteGeometry/TriangularLatticeThreeColoring.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 68013,
+      "sha256": "beb7b38ad603157fa5307a55a06e1d6ea448d2fdb1004125c4df77d2ef230fac",
+      "url": "/api/v1/collected-papers/brouwer-joe-noble-noble-2024-triangular-lattice-question-2/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-25T01:38:17.588420767Z",
+    "record": "brouwer-joe-noble-noble-2024-triangular-lattice-question-2",
+    "repository_name": "10.5281-zenodo.25618297-three-forced-monochromatic-triangles-in-the-nine-row-problem-of-brouwer-joe",
+    "source": {
+      "bytes": 8364,
+      "sha256": "dfde642410ac1918a3db227a1db260443086726e31ba4ed1e434cecbc3c3089e",
+      "url": "/api/v1/collected-papers/brouwer-joe-noble-noble-2024-triangular-lattice-question-2/files/source?version=1"
+    },
+    "title": "Three forced monochromatic triangles in the nine-row problem of Brouwer, Joe, Noble and Noble. Extending Four colors are necessary on the nine-row triangular lattice",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-25T01:38:17.588420767Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "brouwer-joe-noble-noble-2024-triangular-lattice-question-2"
+  }
+}

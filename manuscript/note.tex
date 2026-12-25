@@ -1,0 +1,266 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Three forced monochromatic triangles in the nine-row problem of Brouwer, Joe, Noble and Noble. Extending Four colors are necessary on the nine-row triangular lattice},pdfauthor={Haobo Ma, Wenlin Zhang},pdfsubject={Triangular lattice, CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Three forced monochromatic triangles in the nine-row problem of Brouwer, Joe, Noble and Noble\\[4pt]\large Extending \emph{Four colors are necessary on the nine-row triangular lattice}}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\emergencystretch=1em
+We strengthen the affirmative answer in \emph{Four colors are necessary on the nine-row triangular lattice} (29 November 2026, iis:2611.00401, Theorem, p.~1) to Question~2 of Brouwer, Joe, Noble and Noble (arXiv:2405.12321v1, \S2, p.~4). Exhaustive enumeration gives a minimum of three monochromatic equilateral triangles in a three-coloring. At equality they are pairwise disjoint and exactly one occupies one of six specified positions. Exactly 51 pairs of points can be deleted to allow a proper three-coloring. Counting the six positions twice gives a quartic lower bound on larger patches.
+\end{abstract}
+
+\section{The nine-row threshold}
+
+Write $T_n$ for the points $(i,j)$ with $i,j$ nonnegative integers and
+$i+j<n$, placed at $(i+j/2,\sqrt{3}\,j/2)$. A coloring is proper if no
+equilateral triangle of any size or orientation is monochromatic.
+Brouwer, Joe, Noble and Noble~\cite[Fig.~3 and Question~2, p.~4]{B}
+give a proper three-coloring of $T_8$ and ask
+``Is it true that $T_9$ has no proper 3-coloring?''
+
+Yes. The decision tree in~\cite[Theorem and Proof, p.~1]{C} forces a
+monochromatic triangle. We use its length test and branching order to
+find the minimum and examine every case of equality.
+
+The six symmetries of $T_9$ permute the coordinates of $(i,j,8-i-j)$.
+Call the six images of $\{(0,3),(1,4),(2,2)\}$ under these symmetries
+\emph{marked}. Each is an equilateral triangle of side $\sqrt3$.
+
+\begin{theorem}\label{thm:main}
+On the nine-row triangular lattice $T_9$, the minimum number of monochromatic
+equilateral triangles in a three-coloring is three. In every minimizing
+coloring these triangles are pairwise disjoint and exactly one is a symmetry
+image of $\{(0,3),(1,4),(2,2)\}$. There are $90$ minimizers up to color
+names and $15$ up to color names and lattice patch symmetries.
+
+After any one point is deleted, every three-coloring still has at least two
+monochromatic equilateral triangles. Exactly $51$ unordered pairs can be
+deleted to leave a three-coloring with none. Counting the deleted pair
+as part of the coloring gives $396$ such colorings up to color names
+and $66$ up to color names and patch symmetries.
+\end{theorem}
+
+\begin{proof}
+Number the points from zero in lexicographic order. For each of the
+$\binom{45}{3}=14\,190$ triples, compare the three values of
+\[
+  (2a+b)^2+3b^2=4(a^2+ab+b^2),
+\]
+where $(a,b)$ runs over its side vectors in lattice coordinates.
+By the embedding, these are four times the squared Euclidean lengths.
+Equality selects exactly the $330$ equilateral triples.
+
+For a partial coloring let $C(v,c)$ count triples through an unassigned
+point $v$ whose other two points already have color $c$. Assigning $c$ to
+$v$ completes exactly $C(v,c)$ monochromatic triples. Each such triple
+is charged once, at its last point. A deletion has zero cost and never
+contributes to a pair of equally colored points.
+
+With triangle budget $B$ and deletion budget $H$, start with all points
+unassigned. If none remain, record the coloring. Otherwise choose a point
+$v$ maximizing the number of colors with $C(v,c)>0$, breaking ties by
+larger degree (number of incident triples), then smaller index.
+Try every used color and the least unused color in $\{0,1,2\}$ if one
+remains. For each with $C(v,c)\le B$, assign $c$ and recurse with
+$(B-C(v,c),H)$. If $H>0$, also delete $v$ and recurse with $(B,H-1)$.
+
+Each step fixes one point and costs are nonnegative. The choice of $v$
+is invariant under relabeling, so every completed coloring determines
+its own order of assignment. Naming colors in order of first appearance
+gives exactly one branch per coloring up to color names.
+
+The enumeration in \texttt{verify.py} gives the following counts. To
+identify symmetric solutions, take the least of the six transformed
+strings after renaming colors in order of appearance in each string.
+Deletions retain their own symbol.
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$(B,H)$ & Unused budgets & Up to color names & Up to colors and symmetry\\
+\midrule
+$(3,0)$ & $(0,0)$ & 90 & 15\\
+$(1,1)$ & -- & 0 & 0\\
+$(0,2)$ & $(0,0)$ & 396 & 66\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every solution in the first row has exactly one marked monochromatic
+triangle by direct intersection with the six marked triples. If two
+monochromatic triangles shared a point, deleting it would leave at most
+one, contrary to the middle row. The last row gives $51$ distinct pairs.
+Taking the lexicographically least sorted pair in each orbit gives
+\[
+\begin{array}{ccc}
+(0,2),(2,3)&(0,3),(3,3)&(0,4),(3,2)\\
+(1,2),(3,3)&(1,2),(3,4)&(1,3),(2,4)\\
+(1,3),(3,2)&(1,3),(3,4)&(2,3),(3,2).
+\end{array}
+\]
+For sharpness, each line below lists a coloring in index order, with one
+block for each fixed $i$ and \texttt{x} marking deletions.
+\begin{center}\ttfamily
+211101120 12210002 2010110 200120 22212 0021 101 11 0\\
+221101001 022x0120 0010120 2001x2 22221 1102 012 01 1
+\end{center}
+The same length test gives precisely $(3,6,27)$, $(4,14,20)$ and
+$(5,12,21)$ as monochromatic triples in the first line. In the second,
+deleting $(1,3)$ and $(3,4)$ in lattice coordinates leaves none.
+\end{proof}
+
+\begin{corollary}
+On the $n$-row triangular lattice $T_n$, the minimum number $f(n)$ of colors
+needed to avoid monochromatic equilateral triangles satisfies
+$f(9)=f(10)=f(11)=4$ and $f(n)\ge4$ for every $n\ge9$.
+\end{corollary}
+\begin{proof}
+Restricting to $T_9$ gives the lower bound by~\cite[p.~1]{C}. For the upper bounds in
+\cite[p.~4]{B}, the following coloring of $T_{11}$ in the same notation
+has no monochromatic triple among the $715$ selected by the length test.
+\begin{center}\small\ttfamily
+01310313200 0130212202 020112030 32000203 3211033 322221\\
+33113 0131 102 12 1
+\end{center}
+Restrict this coloring to the smaller patches.
+\end{proof}
+
+\section{Counting triangles at all scales}
+
+Give each marked triangle weight two and every other triangle weight one.
+Every three-coloring of $T_9$ has monochromatic weight at least four.
+Indeed, with exactly three triangles one is marked, and with four or
+more even unit weights suffice. The total weight is only $330+6=336$.
+The weights are invariant under all six symmetries, so they transfer
+unambiguously to any similar copy. For rotated copies this raises the
+ratio of guaranteed weight to total weight from $3/330$ to $4/336$.
+
+\begin{theorem}
+For $n\ge9$, every three-coloring of the $n$-row triangular lattice $T_n$ contains at least
+\[
+ \frac4{123}\sum_{d=1}^{\lfloor(n-1)/8\rfloor}\binom{n-8d+1}{2}
+\]
+monochromatic equilateral triangles. This bound is $n^3/1476+O(n^2)$.
+\end{theorem}
+\begin{proof}
+For each positive integer $d$ in the sum, the copies $(u,v)+dT_9$
+in $T_n$ correspond to $u,v\ge0$ integral with $u+v\le n-1-8d$.
+This gives the binomial coefficient in the sum. Each copy contributes
+monochromatic weight at least four by Theorem~\ref{thm:main}.
+
+For a fixed triangle $A$ define its span by
+\[
+ s(A)=\max_{(i,j)\in A}(i+j)-\min_{(i,j)\in A}i-\min_{(i,j)\in A}j.
+\]
+Translation preserves the span, and dilation by $d$ multiplies it by $d$.
+If $A$ lies in a copy, its preimage has integral span $k$ between $1$ and $8$.
+For each $k$, the scale $d=s(A)/k$ is determined. Subtracting the two
+coordinate minima of the preimage gives a fixed shape, namely $A$ shifted
+to have both minima zero and divided by $d$. Its possible placements in $T_9$
+have minima $a,b\ge0$ with $a+b\le8-k$. Each placement determines the
+translation of the copy uniquely. Thus the incidence multiplicity is at most
+\[
+ \sum_{k=1}^8\binom{10-k}{2}=\binom{10}{3}=120.
+\]
+For the extra unit of weight the preimage must be marked.
+Of the six marked triangles, three are translates of
+$\{(0,1),(1,2),(2,0)\}$ and three are translates of
+$\{(1,0),(2,1),(0,2)\}$, as one sees by subtracting the two coordinate
+minima. Since the side length fixes $d$ and the two normalized sets differ,
+at most three extra incidences are possible. Thus each triangle receives
+weight at most $123$ across all copies. Dividing the total by $123$
+proves the inequality. The binomial sum
+differs from $\int_0^{n/8}(n-8x)^2/2\,dx=n^3/48$ by $O(n^2)$, since the
+quadratic decreases on this interval and the linear terms sum to $O(n^2)$.
+\end{proof}
+
+\newpage
+\section{Rotated copies}
+
+The eight equal steps along each side of a nine-row copy suggest how
+to count copies in every orientation. Their three corners must agree
+modulo eight in both lattice coordinates.
+
+\begin{theorem}
+For $n\ge9$, put $m_{ab}=\max(0,1+\lfloor(n-1-a-b)/8\rfloor)$
+for $0\le a,b\le7$. In every three-coloring of the $n$-row
+triangular lattice $T_n$, the number of monochromatic equilateral
+triangles is at least
+\[
+ \frac{1}{84}\sum_{a,b=0}^7\binom{m_{ab}+2}{4}
+ =\frac{n^4}{129\,024}+O(n^3).
+\]
+\end{theorem}
+\begin{proof}
+The residue class $(a,b)$ consists of $(a,b)+8T_{m_{ab}}$, with
+$T_0$ empty. By the equilateral triangle count in~\cite[p.~2]{B},
+$T_m$ has $\binom{m+2}{4}$ such triangles, also valid for $m=0$.
+Thus the sum counts all possible outer triangles.
+Each gives a copy of $T_9$ by taking the points
+\[
+ P+i(Q-P)/8+j(R-P)/8,\qquad i,j\ge0,\quad i+j\le8,\quad i,j\in\mathbb Z,
+\]
+where $P,Q,R$ are its vertices. These points have integer coordinates
+and lie in the convex hull of $T_n$. Permuting the vertices permutes
+the three weights $8-i-j,i,j$, so the copy is independent of the
+ordering. Different outer triangles give different convex hulls.
+
+Each copy contributes monochromatic weight at least four.
+To bound the number of copies containing one fixed triangle $A$, consider
+the orientation-preserving similarities taking a triangle of $T_9$ onto
+$A$. Each of the $330$ possible preimages gives exactly three maps,
+one for each cyclic matching of the vertices. Each copy containing $A$
+accounts for three of these maps because the outer vertices admit three
+cyclic matchings and rotation through $120^\circ$ preserves $T_9$.
+All three maps give the same preimage weight by symmetry. Summing
+these weights over maps and dividing by three bounds the contribution
+of $A$ by $336$. Double counting gives $4/336=1/84$. Finally
+$m_{ab}=n/8+O(1)$ uniformly, giving leading coefficient
+$64/(84\cdot24\cdot8^4)$.
+\end{proof}
+
+Since there are $\binom{n+2}{4}$ equilateral triangles altogether,
+the bound has the correct order. Theorem~3 can be stronger on smaller
+patches. For $n=17$ it gives $184/123$ compared with $47/84$ here.
+
+\paragraph{Verification.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/637e1336c682d412c382fe504027bee7a9b8b4bc/D5/S0/FiniteGeometry/TriangularLatticeThreeColoring.lean}{\texttt{TriangularLatticeThreeColoring.lean}},
+the declaration \texttt{result} proves that every map $T_9\to\{0,1,2\}$
+gives three distinct points of one color at equal pairwise Euclidean distances.
+The minimum, equality cases, deletion results and displayed colorings use the finite
+checks in \texttt{verify.py}. Both incidence bounds are written deductions.
+
+\begin{thebibliography}{9}
+\bibitem{B} G.~A. Brouwer, J. Joe, A.~A. Noble and M. Noble,
+\emph{Problems on the Triangular Lattice} (2024).
+\href{https://arxiv.org/abs/2405.12321v1}{arXiv:2405.12321v1}.
+\bibitem{C} \emph{Every three-coloring of the nine-row triangular grid has a monochromatic equilateral triangle},
+Is it solved? journal, 29 November 2026,
+\href{https://isitsolved.com/journal/2611.00401/every-three-coloring-of-the-nine-row-triangular-grid-has}{iis:2611.00401}.
+The linked PDF is headed \emph{Four colors are necessary on the nine-row triangular lattice}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
+

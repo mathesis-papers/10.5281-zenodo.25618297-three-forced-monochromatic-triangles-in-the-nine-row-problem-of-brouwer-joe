@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:brouwer-joe-noble-noble-2024-triangular-lattice-question-2:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "637e1336c682d412c382fe504027bee7a9b8b4bc",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/637e1336c682d412c382fe504027bee7a9b8b4bc/D5/S0/FiniteGeometry/TriangularLatticeThreeColoring.lean"
+      },
+      "lineage": "collected:brouwer-joe-noble-noble-2024-triangular-lattice-question-2:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "brouwer-joe-noble-noble-2024-triangular-lattice-question-2",
+      "scope": "in_scope",
+      "statement": "On the nine-row triangular lattice $T_9$, the minimum number of monochromatic\nequilateral triangles in a three-coloring is three. In every minimizing\ncoloring these triangles are pairwise disjoint and exactly one is a symmetry\nimage of $\\{(0,3),(1,4),(2,2)\\}$. There are $90$ minimizers up to color\nnames and $15$ up to color names and lattice patch symmetries.\n\nAfter any one point is deleted, every three-coloring still has at least two\nmonochromatic equilateral triangles. Exactly $51$ unordered pairs can be\ndeleted to leave a three-coloring with none. Counting the deleted pair\nas part of the coloring gives $396$ such colorings up to color names\nand $66$ up to color names and patch symmetries.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Three forced monochromatic triangles in the nine-row problem of Brouwer, Joe, Noble and Noble. Extending Four colors are necessary on the nine-row triangular lattice",
+      "toolchain": null,
+      "version": 1,
+      "work": "brouwer-joe-noble-noble-2024-triangular-lattice-question-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:brouwer-joe-noble-noble-2024-triangular-lattice-question-2:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "637e1336c682d412c382fe504027bee7a9b8b4bc",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/637e1336c682d412c382fe504027bee7a9b8b4bc/D5/S0/FiniteGeometry/TriangularLatticeThreeColoring.lean"
+      },
+      "lineage": "collected:brouwer-joe-noble-noble-2024-triangular-lattice-question-2:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "brouwer-joe-noble-noble-2024-triangular-lattice-question-2",
+      "scope": "in_scope",
+      "statement": "On the $n$-row triangular lattice $T_n$, the minimum number $f(n)$ of colors\nneeded to avoid monochromatic equilateral triangles satisfies\n$f(9)=f(10)=f(11)=4$ and $f(n)\\ge4$ for every $n\\ge9$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Three forced monochromatic triangles in the nine-row problem of Brouwer, Joe, Noble and Noble. Extending Four colors are necessary on the nine-row triangular lattice",
+      "toolchain": null,
+      "version": 1,
+      "work": "brouwer-joe-noble-noble-2024-triangular-lattice-question-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:brouwer-joe-noble-noble-2024-triangular-lattice-question-2:1:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "637e1336c682d412c382fe504027bee7a9b8b4bc",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/637e1336c682d412c382fe504027bee7a9b8b4bc/D5/S0/FiniteGeometry/TriangularLatticeThreeColoring.lean"
+      },
+      "lineage": "collected:brouwer-joe-noble-noble-2024-triangular-lattice-question-2:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "brouwer-joe-noble-noble-2024-triangular-lattice-question-2",
+      "scope": "in_scope",
+      "statement": "For $n\\ge9$, every three-coloring of the $n$-row triangular lattice $T_n$ contains at least\n\\[\n \\frac4{123}\\sum_{d=1}^{\\lfloor(n-1)/8\\rfloor}\\binom{n-8d+1}{2}\n\\]\nmonochromatic equilateral triangles. This bound is $n^3/1476+O(n^2)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Three forced monochromatic triangles in the nine-row problem of Brouwer, Joe, Noble and Noble. Extending Four colors are necessary on the nine-row triangular lattice",
+      "toolchain": null,
+      "version": 1,
+      "work": "brouwer-joe-noble-noble-2024-triangular-lattice-question-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:brouwer-joe-noble-noble-2024-triangular-lattice-question-2:1:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "637e1336c682d412c382fe504027bee7a9b8b4bc",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/637e1336c682d412c382fe504027bee7a9b8b4bc/D5/S0/FiniteGeometry/TriangularLatticeThreeColoring.lean"
+      },
+      "lineage": "collected:brouwer-joe-noble-noble-2024-triangular-lattice-question-2:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "brouwer-joe-noble-noble-2024-triangular-lattice-question-2",
+      "scope": "in_scope",
+      "statement": "For $n\\ge9$, put $m_{ab}=\\max(0,1+\\lfloor(n-1-a-b)/8\\rfloor)$\nfor $0\\le a,b\\le7$. In every three-coloring of the $n$-row\ntriangular lattice $T_n$, the number of monochromatic equilateral\ntriangles is at least\n\\[\n \\frac{1}{84}\\sum_{a,b=0}^7\\binom{m_{ab}+2}{4}\n =\\frac{n^4}{129\\,024}+O(n^3).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Three forced monochromatic triangles in the nine-row problem of Brouwer, Joe, Noble and Noble. Extending Four colors are necessary on the nine-row triangular lattice",
+      "toolchain": null,
+      "version": 1,
+      "work": "brouwer-joe-noble-noble-2024-triangular-lattice-question-2"
+    }
+  ]
+}
